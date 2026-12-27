@@ -1,0 +1,22 @@
+/* Universal selector */
+
+*{
+    color: aqua;
+}
+
+/* Element or type selector */
+span{
+    background-color: black;
+}
+
+/* Class select */
+
+.par{
+    color: blue;
+}
+
+/* Id select */
+
+#text{
+    color: brown;
+}

@@ -1,0 +1,135 @@
+/* Universal selector */
+
+/* *{
+    color: aqua;
+} */
+
+/* Element or type selector */
+span{
+    background-color: black;
+}
+
+/* Class select */
+
+.par{
+    color: blue;
+}
+
+/* Id select */
+
+#text{
+    color: brown;
+}
+
+/* Group Selector */
+h4,h5{
+    color: blueviolet;
+}
+
+/* Descentant (it works in case of nested)
+it works when one tag inside another tag and u want to apply for nested tag than use it
+*/
+div p{
+    color: yellowgreen;
+}
+
+/* Child Selector parent child here parent ul and child li */
+ul>li{
+    color: crimson;
+}
+
+
+/* adjuscent Selector */
+h2+p{
+    background-color: brown;
+}
+
+/* Now apply after h2 */
+h2~p{
+    background-color: greenyellow;
+}
+
+/* It is used when u want colurs etc inside input box */
+/* Attribute selector */
+[type="text"]{
+     color:red;
+}
+
+/* OR */
+input[type="text"]{
+    color: red;
+}
+
+/* pseudo selector */
+/* it is used when we hower any button or any thing then u want to change for that purpose */
+
+h2:hover{
+    color: tomato;
+}
+
+/* we have 3 paragrap and we want to apply at 3 number then use it this one selector */
+p:nth-of-type(4){
+
+background-color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

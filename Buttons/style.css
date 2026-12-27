@@ -1,0 +1,72 @@
+.btn{
+    padding: 5px 8px;
+    margin: 8px;
+    /* border: 2px solid red; */
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.5s ease;
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+}
+
+/* Primary */
+.btn-primary{
+    background-color: rgb(67, 67, 229);
+
+}
+.btn-primary:hover{
+    background-color: rgb(93, 65, 65);
+}
+
+/* Secondary */
+.btn-Secondary{
+    background-color: rgb(110, 110, 117);
+
+}
+.btn-Secondary:hover{
+    background-color: rgb(43, 39, 39);
+}
+
+
+/* Success */
+.btn-success{
+    background-color: rgb(62, 243, 8);
+
+}
+.btn-success:hover{
+    background-color: rgb(103, 30, 30);
+}
+
+/* Danger */
+.btn-danger{
+    background-color: rgb(215, 20, 26);
+
+}
+.btn-danger:hover{
+    background-color: rgb(129, 6, 6);
+}
+
+/* Warning */
+.btn-warning{
+    background-color: rgb(238, 159, 14);
+
+}
+.btn-warning:hover{
+    background-color: rgb(205, 145, 25);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,78 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: aliceblue;
+    color: black;
+    margin: 20px;
+}
+
+.title{
+    font-size: 32px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.paragraph{
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.small-text{
+  font-size: 12px;
+}
+
+.bold-text{
+    font-weight: bold;
+}
+
+.itelic-text{
+    font-style: italic;
+}
+
+.underline-text{
+  text-decoration: underline;
+}
+
+.line-through-text{
+    text-decoration: line-through;
+}
+
+.uppercase-text{
+    text-transform: uppercase;
+}
+
+.letter-spacing{
+    letter-spacing: 3px;
+}
+
+.word-spacing{
+    word-spacing: 10px;
+}
+
+.center-text{
+    text-align: center;
+ }
+
+ .shadow-text{
+    font-size: 20px;
+    text-shadow: 2px 2px 5px rgba(red, green, blue, alpha);
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

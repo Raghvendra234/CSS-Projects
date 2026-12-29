@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+      <header class="header" id="header">
+        <div class="logo-container">
+         <a href="./index.html"><img src="./cart.png" alt="Logo" height="40" width="200"></a>
+         <span class="logo-text">Learning Website</span>
+        </div>
+
+        <!- Navbar mobile only for responsive  three span to draw three line -->
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+       <nav class="nav" id="navbar">
+        <a href="./about.html"  class="nav-link">About</a>
+        <a href="./contact.html"class="nav-link">Contact</a>
+        <a href="./media.html"  class="nav-link">Media</a>
+
+        <!-- For Login -->
+         <a href="./login.html" class="nav-link login-btn">Login</a>
+
+       </nav> 
+    </header>
+    
+    <!-- Hero Section -->
+     <!-- Left Part -->
+
+     <section class="container hero">
+     <div class="hero-text">
+        <h1 class="hero-title">Welcome to Our Website</h1>
+        <p>
+          This landing page includes extra content so the footer naturally stays at the bottom of the page,
+                without CSS tricks.  
+        </p>
+
+        <h3 class="section-title">Our Mission</h3>
+        <p class="section-para">
+           We aim to deliver the simplest example website built using pure HTML. No styling frameworks —
+                just clean classic HTML.  
+        </p>
+
+        <p class="section-para">
+           You can continue adding text, paragraphs, lists, or images. More content pushes the footer down
+                naturally.  
+        </p>
+
+            <p class="section-para">
+           We aim to deliver the simplest example website built using pure HTML. No styling frameworks —
+                just clean classic HTML.  
+        </p>
+
+        <p class="section-para">
+           You can continue adding text, paragraphs, lists, or images. More content pushes the footer down
+                naturally.  
+        </p>
+     </div>
+     <!--Right Part  -->
+     <div class="hero-image-box">
+        <img src="./image.svg" alt="HTML" class="hero-image">
+        <h3 class="image-caption">Figure: HTML</h3>
+     </div>
+
+     </section>
+     
+     <!-- Testimonial Cards -->
+   <section class="testimonial-section">
+    <h2 class="testimonial-heading">What Our Students Say</h2>
+    <div class="testimonial-container">
+        <div class="testimonial-card">
+            <p >"This channel helped me understand coding basics in the simplest way!"</p>
+                    <h4>- Amar</h4>
+        </div>
+
+        <div class="testimonial-card">
+              <p >"Clean content, beginner-friendly, and easy to navigate. Highly recommended."</p>
+                    <h4>- Samar</h4>
+        </div>
+        <div class="testimonial-card">
+               <p >"Amazing resource for anyone starting their web development journey!"</p>
+                    <h4>- Karan</h4>
+        </div>
+        <div class="testimonial-card">
+             <p >"Amazing resource for anyone starting their web development journey!"</p>
+                    <h4>- Sameer</h4>
+        </div>
+        <div class="testimonial-card">
+               <p>"Amazing resource for anyone starting their web development journey!"</p>
+                    <h4>- Sagar</h4>
+        </div>
+    </div>
+   </section>
+
+   <!-- Footer -->
+    <footer class="footer">
+        <p class="footer-text">@ 2026 | All Rights Reserved</p>
+    </footer>
+
+
+<script>
+//Hamburger logic
+  const hamburger=document.getElementById("hamburger");
+  const navbar=document.getElementById("navbar");
+
+  hamburger.addEventListener("click", ()=>{
+    navbar.classList.toggle("active");
+    hamburger.classList.toggle("open");
+  })
+
+
+  //SCROLL LOGIC
+  const haeder=document.getElementById("header");
+    window.addEventListener("scroll", ()=>{
+          if(window.scrollY){
+            header.classList.add("scrolled")
+          }else{
+            header.classList.remove("scrolled");
+          }
+    })
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
